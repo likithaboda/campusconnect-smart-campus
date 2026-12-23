@@ -1,6 +1,13 @@
 # CampusConnect — Smart Campus Management Portal
 A Java Spring Boot starter web application for students and campus administrators. Uses Spring MVC, Thymeleaf, Spring Security, JPA and a local H2 database by default, with an optional MySQL profile.
 
+## Live Demo
+
+[Launch CampusConnect](https://campusconnect-smart-campus.onrender.com)
+
+Visitors can register a student account to explore all four campus service modules.
+
+Hosted on Render using Docker. This demo may take longer to load after inactivity, and demo data may reset after a restart. Please use fictional information.
 ## Start on Windows (Java 21)
 Extract the ZIP, open the inner CampusConnect folder in VS Code (the folder containing pom.xml and mvnw.cmd), then open its terminal:
 ```powershell
